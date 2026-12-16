@@ -40,10 +40,10 @@ input_data = pd.DataFrame({
 
 
 # Make the prediction using the loaded model
-prediction = Best_model.predict(input_data)
+predict = Best_model.predict(input_data)
 
-if st.button("Prediction"):
-   st.write(f"The predicted price of the house is: ${prediction[0]:,.2f}")
+if st.button("Predict"):
+   st.write(f"The predicted price of the house is: ${predict[0]:,.2f}")
 else:
-   st.write("Please adjust the parameters and click the 'Prediction' button to see the predicted house price.")
+   st.write("Please adjust the parameters and click the 'Predict' button to see the predicted house price.")
 
