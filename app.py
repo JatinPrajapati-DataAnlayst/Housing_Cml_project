@@ -8,7 +8,7 @@ from catboost import CatBoostRegressor
 
 
 
-st.title("California Housing Price Prediction - Machine Learning Model Deployment")
+st.title("California Housing Price Prediction - Machine Learning Project")
 
 Best_model = pickle.load(open('housing.pkl', 'rb'))
 
@@ -46,4 +46,4 @@ if st.button("Prediction"):
    st.write(f"The predicted price of the house is: ${prediction[0]:,.2f}")
 else:
    st.write("Please adjust the parameters and click the 'Prediction' button to see the predicted house price.")
-   
+
