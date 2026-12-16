@@ -15,7 +15,7 @@ Best_model = pickle.load(open('housing.pkl', 'rb'))
 
 # Get The input data from the user which i need to be predict the price of the house
 
-st.sidebar.header("User Input Parameters")
+st.sidebar.header("User Input Features")
 
 MedInc = st.sidebar.slider("Median Income", 20000, 150000, 20000)
 HouseAge = st.sidebar.slider("House Age", 1, 100, 25)
